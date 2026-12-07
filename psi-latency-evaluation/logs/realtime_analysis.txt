@@ -1,0 +1,23 @@
+REAL-TIME MONITORING ANALYSIS
+================================
+CSV file: /home/admin1/memory-latency-research/data/realtime_run1.csv
+Total samples: 360
+Valid latency samples: 360
+HTTP 200 responses: 360
+Failed/other responses: 0
+
+LATENCY (milliseconds)
+Median: 1.984
+P95: 3.505
+P99: 3.694
+Maximum: 19.160
+Samples at or above 8 ms: 1
+
+SYSTEM SIGNALS
+Maximum memory PSI some avg10: 0.000%
+Minimum available memory: 7548156 kB
+
+INTERPRETATION
+These are real measurements from this monitoring run.
+The 8 ms threshold is exploratory and is not a validated spike definition.
+This run alone cannot establish predictive accuracy or causation.

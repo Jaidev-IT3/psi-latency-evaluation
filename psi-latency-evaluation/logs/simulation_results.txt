@@ -1,0 +1,19 @@
+SYNTHETIC SIMULATION — NOT REAL KERNEL EXPERIMENT DATA
+Rows generated: 5760
+Training rows (workloads 0-5): 4320
+Held-out test rows (workloads 6-7): 1440
+Spike threshold: latency >= 8.0 ms
+Prediction horizon: next 2 seconds
+Test spike prevalence: 0.1208
+
+LOGISTIC REGRESSION, probability threshold 0.5
+TP=104 FP=15 FN=70 TN=1251
+Precision=0.8739
+Recall=0.5977
+F1=0.7099
+Average precision=0.7653
+
+PSI-ONLY HEURISTIC COMPARATOR
+PSI threshold=0.2003
+Precision=0.1895
+Recall=0.9713
